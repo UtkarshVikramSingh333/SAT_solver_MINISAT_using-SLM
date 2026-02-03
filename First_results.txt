@@ -1,0 +1,33 @@
+PS C:\Users\hp\Desktop\MINSAT\SLM-integrated-with-SAT-solver> python run_solver.py
+Initialized optimizer using Ollama model: llama3.2:1b
+
+--- Iteration 1/3 ---
+
+[AI] Querying llama3.2:1b...
+      Generated -> Decay: 0.95 | Random: 0.02
+[Comp] Compiling MiniSat...
+       Compilation successful.
+[Run] Solving test4.cnf...
+      Runtime: 1.084s | Conflicts: 0
+
+--- Iteration 2/3 ---
+
+[AI] Querying llama3.2:1b...
+      Generated -> Decay: 0.95 | Random: 0.02
+[Comp] Compiling MiniSat...
+       Compilation successful.
+[Run] Solving test4.cnf...
+      Runtime: 0.112s | Conflicts: 0
+
+--- Iteration 3/3 ---
+
+[AI] Querying llama3.2:1b...
+      Generated -> Decay: 0.95 | Random: 0.02
+[Comp] Compiling MiniSat...
+       Compilation successful.
+[Run] Solving test4.cnf...
+      Runtime: 0.095s | Conflicts: 0
+
+=== Best Result Found ===
+Runtime: 0.0954s
+Params:  Decay=0.95, Random=0.02
