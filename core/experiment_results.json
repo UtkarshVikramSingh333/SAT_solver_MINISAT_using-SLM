@@ -1,0 +1,50 @@
+[
+  {
+    "iteration": 1,
+    "params": {
+      "decay_rate": 0.95,
+      "random_freq": 0.02,
+      "reasoning": "Starting with standard decay rate for balanced activity retention, adding small random frequency to prevent getting stuck in local minima while maintaining mostly deterministic behavior"
+    },
+    "metrics": {
+      "runtime": 0.40080881118774414,
+      "conflicts": 0,
+      "decisions": 0,
+      "propagations": 0,
+      "solved": true,
+      "satisfiable": true
+    }
+  },
+  {
+    "iteration": 2,
+    "params": {
+      "decay_rate": 0.85,
+      "random_freq": 0.1,
+      "reasoning": "Lower decay rate allows faster forgetting of old variable importance, while higher random frequency helps escape potential local optima since previous attempt had 0 conflicts but may have been stuck"
+    },
+    "metrics": {
+      "runtime": 0.30641818046569824,
+      "conflicts": 0,
+      "decisions": 0,
+      "propagations": 0,
+      "solved": true,
+      "satisfiable": true
+    }
+  },
+  {
+    "iteration": 3,
+    "params": {
+      "decay_rate": 0.92,
+      "random_freq": 0.05,
+      "reasoning": "Higher decay rate preserves recent conflict information longer, while minimal randomization maintains focus on proven heuristics given the zero conflicts baseline"
+    },
+    "metrics": {
+      "runtime": 0.30698704719543457,
+      "conflicts": 0,
+      "decisions": 0,
+      "propagations": 0,
+      "solved": true,
+      "satisfiable": true
+    }
+  }
+]
